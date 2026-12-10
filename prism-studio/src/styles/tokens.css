@@ -1,0 +1,45 @@
+:root {
+  /* Surface */
+  --bg: #050506;
+  --bg-2: #0b0b0d;
+  --panel: #2b2b2d;           /* panel abu arang (referensi dashboard) */
+  --panel-2: #353537;
+  --pill: #e4e4e6;            /* pill terang (referensi dashboard) */
+  --pill-ink: #101012;
+
+  /* Text */
+  --ink: #f4f4f5;
+  --ink-2: #b6b6bd;
+  --ink-3: #7c7c85;
+
+  /* Lines & glass */
+  --line: rgba(255, 255, 255, 0.11);
+  --line-2: rgba(255, 255, 255, 0.2);
+  --glass-hi: rgba(255, 255, 255, 0.065);
+  --glass-lo: rgba(255, 255, 255, 0.015);
+
+  /* Status */
+  --ok: #7dffb2;
+  --warn: #ffd36b;
+  --err: #ff7a8a;
+  --info: #7fc8ff;
+
+  /* Spektrum prisma — dipakai hemat sebagai aksen */
+  --prism: linear-gradient(110deg, #ff8ad8 0%, #8f8cff 28%, #59d8ff 52%, #80ffc0 76%, #ffe38a 100%);
+
+  /* Radius */
+  --r-xl: 28px;
+  --r-lg: 22px;
+  --r-md: 14px;
+  --r-sm: 10px;
+  --r-pill: 999px;
+
+  --shadow: 0 28px 60px -24px rgba(0, 0, 0, 0.85), inset 0 1px 0 rgba(255, 255, 255, 0.12);
+
+  --font-body: var(--font-inter), system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-display: var(--font-grotesk), var(--font-inter), system-ui, sans-serif;
+  --font-mono: ui-monospace, 'SF Mono', 'JetBrains Mono', Menlo, Consolas, monospace;
+
+  --rail-w: 84px;
+  --gap: 14px;
+}
